@@ -16,9 +16,11 @@
   <a href="https://github.com/paridhisingla">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+
   <a href="https://www.linkedin.com/in/paridhi-singla9/">
     <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+
   <a href="mailto:paridhisingla66@gmail.com">
     <img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
@@ -76,12 +78,12 @@ I am particularly interested in **product-focused engineering**, where performan
 
 # AI / ML Expertise
 
-| Domain                       |  Proficiency | Details                                                                   |
-| :--------------------------- | :----------: | :------------------------------------------------------------------------ |
-| AI-Enabled Applications      | Intermediate | Exploring the integration of AI capabilities into software applications   |
-| AI-Assisted Development      | Intermediate | Using AI tools to accelerate development, debugging and problem solving   |
-| Machine Learning             |   Exploring  | Building foundational understanding of ML concepts and applications       |
-| Intelligent Software Systems |   Exploring  | Interested in combining software engineering with AI-driven functionality |
+| Domain | Proficiency | Details |
+| :--- | :---: | :--- |
+| AI-Enabled Applications | Intermediate | Exploring the integration of AI capabilities into software applications |
+| AI-Assisted Development | Intermediate | Using AI tools to accelerate development, debugging and problem solving |
+| Machine Learning | Exploring | Building foundational understanding of ML concepts and applications |
+| Intelligent Software Systems | Exploring | Interested in combining software engineering with AI-driven functionality |
 
 ---
 
@@ -94,14 +96,14 @@ I am particularly interested in **product-focused engineering**, where performan
 
 A MERN-based stock trading and portfolio management application focused on secure backend services, transaction workflows, authentication, authorization, and efficient data management.
 
-| Category        | Details                                                   |
-| :-------------- | :-------------------------------------------------------- |
-| **Stack**       | MongoDB · Express.js · React.js · Node.js                 |
-| **Scale**       | Full-stack web application                                |
-| **Performance** | REST API optimization and efficient MongoDB operations    |
-| **Security**    | Authentication · Authorization · API validation           |
-| **Impact**      | Supports stock trading and portfolio management workflows |
-| **Repository**  | [GitHub](https://github.com/paridhisingla)                |
+| Category | Details |
+| :--- | :--- |
+| **Stack** | MongoDB · Express.js · React.js · Node.js |
+| **Scale** | Full-stack web application |
+| **Performance** | REST API optimization and efficient MongoDB operations |
+| **Security** | Authentication · Authorization · API validation |
+| **Impact** | Supports stock trading and portfolio management workflows |
+| **Repository** | [GitHub](https://github.com/paridhisingla) |
 
 ### Engineering Work
 
@@ -123,14 +125,14 @@ A MERN-based stock trading and portfolio management application focused on secur
 
 A full-stack rental management platform with separate user and administrative workflows for managing vehicles, users, and bookings.
 
-| Category        | Details                                           |
-| :-------------- | :------------------------------------------------ |
-| **Stack**       | MERN Stack                                        |
-| **Scale**       | Full-stack management application                 |
-| **Performance** | Structured database operations and REST APIs      |
-| **Security**    | Authentication · Validation · Error Handling      |
-| **Impact**      | Centralizes vehicle rental and booking operations |
-| **Repository**  | [GitHub](https://github.com/paridhisingla)        |
+| Category | Details |
+| :--- | :--- |
+| **Stack** | MERN Stack |
+| **Scale** | Full-stack management application |
+| **Performance** | Structured database operations and REST APIs |
+| **Security** | Authentication · Validation · Error Handling |
+| **Impact** | Centralizes vehicle rental and booking operations |
+| **Repository** | [GitHub](https://github.com/paridhisingla) |
 
 ### Engineering Work
 
@@ -152,14 +154,14 @@ A full-stack rental management platform with separate user and administrative wo
 
 A centralized MERN-based platform for managing students, faculty, courses, and administrative operations.
 
-| Category        | Details                                           |
-| :-------------- | :------------------------------------------------ |
-| **Stack**       | MongoDB · Express.js · React.js · Node.js         |
-| **Scale**       | Centralized academic management platform          |
-| **Performance** | Efficient backend APIs and database operations    |
-| **Security**    | Role-Based Access Control                         |
-| **Impact**      | Centralizes academic and administrative workflows |
-| **Repository**  | [GitHub](https://github.com/paridhisingla)        |
+| Category | Details |
+| :--- | :--- |
+| **Stack** | MongoDB · Express.js · React.js · Node.js |
+| **Scale** | Centralized academic management platform |
+| **Performance** | Efficient backend APIs and database operations |
+| **Security** | Role-Based Access Control |
+| **Impact** | Centralizes academic and administrative workflows |
+| **Repository** | [GitHub](https://github.com/paridhisingla) |
 
 ### Engineering Work
 
@@ -201,11 +203,11 @@ Pursuing a Bachelor of Engineering in Computer Science with a current CGPA of **
 
 <div align="center">
 
-| Recognition               | Details                                                                     |
-| :------------------------ | :-------------------------------------------------------------------------- |
-| 🥉 **2nd Runner-Up**      | University-level hackathon                                                  |
-| **Hackathon Development** | Built and presented a software solution in a competitive environment        |
-| **Problem Solving**       | Applied software engineering and analytical thinking to project development |
+| Recognition | Details |
+| :--- | :--- |
+| 🥉 **2nd Runner-Up** | University-level hackathon |
+| **Hackathon Development** | Built and presented a software solution in a competitive environment |
+| **Problem Solving** | Applied software engineering and analytical thinking to project development |
 
 </div>
 
@@ -215,7 +217,7 @@ Pursuing a Bachelor of Engineering in Computer Science with a current CGPA of **
 
 ### Cisco Networking Academy
 
-![Cisco](https://img.shields.io/badge/Cisco-Cyber%20Security%20Essentials-6366F1?style=for-the-badge\&logo=cisco\&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Cyber%20Security%20Essentials-6366F1?style=for-the-badge&logo=cisco&logoColor=white)
 
 **Cyber Security Essentials**
 
@@ -223,11 +225,11 @@ Pursuing a Bachelor of Engineering in Computer Science with a current CGPA of **
 
 ### Coursera
 
-![Coursera](https://img.shields.io/badge/Coursera-Networks%20%26%20Cybersecurity-7C3AED?style=for-the-badge\&logo=coursera\&logoColor=white)
+![Coursera](https://img.shields.io/badge/Coursera-Networks%20%26%20Cybersecurity-7C3AED?style=for-the-badge&logo=coursera&logoColor=white)
 
 **Networks and Cybersecurity**
 
-![Coursera](https://img.shields.io/badge/Coursera-Full%20Stack%20Web%20Development%20with%20React-8B5CF6?style=for-the-badge\&logo=coursera\&logoColor=white)
+![Coursera](https://img.shields.io/badge/Coursera-Full%20Stack%20Web%20Development%20with%20React-8B5CF6?style=for-the-badge&logo=coursera&logoColor=white)
 
 **Full Stack Web Development with React — Meta**
 
@@ -235,7 +237,7 @@ Pursuing a Bachelor of Engineering in Computer Science with a current CGPA of **
 
 ### Google Cloud
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Career%20Readiness%20Program-4F46E5?style=for-the-badge\&logo=googlecloud\&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Career%20Readiness%20Program-4F46E5?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 **Cloud Computing Fundamentals**
 
@@ -245,7 +247,7 @@ Pursuing a Bachelor of Engineering in Computer Science with a current CGPA of **
 
 <div align="center">
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/Paridhi_Singla/">
 <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
@@ -344,40 +346,3 @@ open_to:
   - Backend Engineering
   - Technical Collaborations
   - AI-Enabled Product Development
-```
-
----
-
-# Connect
-
-<div align="center">
-
-I'm open to **software engineering opportunities, technical collaborations, and projects involving full-stack development, backend engineering, and AI-enabled applications.**
-
-<br>
-
-<a href="mailto:paridhisingla66@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/paridhi-singla9/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-6366F1?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/paridhisingla">
-<img src="https://img.shields.io/badge/GitHub-Follow-4C1D95?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### `Build • Learn • Solve • Evolve`
-
-<i>Focused on building meaningful software, solving challenging problems, and continuously growing as an engineer.</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:4C1D95,100:0D1117&height=120&section=footer"/>
-
-</div>
