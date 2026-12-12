@@ -1,348 +1,121 @@
-<div align="center">
+# Hi, I'm Paridhi Singla 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:1E1B4B&height=180&section=header&text=PARIDHI%20SINGLA&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=58&descSize=18&descColor=C4B5FD"/>
+**Software Engineer | Full-Stack Developer | Problem Solver**
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Full-Stack+Development+%7C+Backend+Engineering;Java+%7C+MERN+%7C+REST+APIs;Data+Structures+%26+Algorithms;Designing+Reliable+User-Focused+Applications" />
-</p>
+Computer Science Engineering student at **Chitkara University**, passionate about building scalable applications, developing backend systems, and solving real-world problems.
 
-<p>
-  <img src="https://img.shields.io/badge/B.Tech%20CSE-Chitkara%20University-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CGPA-8.66-6366F1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Location-India-4F46E5?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-</p>
+- 🎓 B.E. Computer Science Engineering
+- 📊 CGPA: 8.66/10
+- 💻 Interested in Software Engineering, Full-Stack & Backend Development
+- 🌱 Currently exploring Next.js, Spring Boot, AWS and System Design
+- 🧩 200+ DSA problems solved
 
-<p>
-  <a href="https://github.com/paridhisingla">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+## 🔗 Connect With Me
 
-  <a href="https://www.linkedin.com/in/paridhi-singla9/">
-    <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:paridhisingla66@gmail.com">
-    <img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=paridhisingla&label=PROFILE+VIEWS&color=7C3AED&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/paridhisingla?label=FOLLOWERS&color=6366F1&style=flat-square"/>
-  <img src="https://img.shields.io/github/stars/paridhisingla?label=STARS&color=8B5CF6&style=flat-square"/>
-</p>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/paridhisingla)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paridhi-singla9/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:paridhisingla66@gmail.com)
 
 ---
 
-## About
+## 🛠️ Technical Skills
 
-I am a **Computer Science Engineer** focused on building reliable, scalable, and user-oriented software applications.
+**Languages:** Java, C++, C, Python, JavaScript
 
-My core strengths include **MERN stack development, Java, RESTful API development, database management, backend engineering, and problem solving**.
+**Frontend:** HTML, CSS, React.js, Next.js, Redux, Bootstrap
 
-I enjoy working across the software development lifecycle — from understanding requirements and designing application architecture to implementing APIs, developing responsive interfaces, managing databases, testing, debugging, and deployment.
+**Backend:** Node.js, Express.js, Spring Boot, REST APIs
 
-I am particularly interested in **product-focused engineering**, where performance, maintainability, scalability, and user experience contribute directly to meaningful outcomes.
+**Databases:** MongoDB, MySQL, PostgreSQL
 
-### Open To
-
-`Software Engineering` · `Full-Stack Development` · `Backend Engineering` · `Java Development` · `MERN Development` · `AI-Enabled Applications`
+**Tools & Technologies:** Git, GitHub, Docker, Linux, AWS, Postman
 
 ---
 
-# Technical Stack
+## 🚀 Featured Projects
 
-<div align="center">
+### 1. StockAura – Stock Trading Platform
+- Developed a MERN-based stock trading and portfolio management application.
+- Implemented authentication, authorization and REST APIs.
+- Worked on database management and API optimization.
 
-### Languages
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js
 
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,javascript"/>
+### 2. Car Rental Management System
+- Built a full-stack vehicle rental management application.
+- Developed separate user and admin functionalities.
+- Designed database schemas for vehicles, users and bookings.
 
-### Frontend
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,redux,bootstrap"/>
+### 3. Campus Management System
+- Developed a centralized academic management platform.
+- Implemented role-based access control.
+- Managed student, faculty and course information.
 
-### Backend & Databases
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,postgresql"/>
-
-### Cloud, DevOps & Tooling
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,postman,vercel"/>
-
-</div>
-
----
-
-# AI / ML Expertise
-
-| Domain | Proficiency | Details |
-| :--- | :---: | :--- |
-| AI-Enabled Applications | Intermediate | Exploring the integration of AI capabilities into software applications |
-| AI-Assisted Development | Intermediate | Using AI tools to accelerate development, debugging and problem solving |
-| Machine Learning | Exploring | Building foundational understanding of ML concepts and applications |
-| Intelligent Software Systems | Exploring | Interested in combining software engineering with AI-driven functionality |
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js
 
 ---
 
-# Featured Projects
+## 💼 Experience
 
-<details>
-<summary><b>StockAura — Stock Trading & Portfolio Management Platform</b></summary>
+**Computer Science Engineering – Chitkara University**
 
-<br>
+August 2023 – Present
 
-A MERN-based stock trading and portfolio management application focused on secure backend services, transaction workflows, authentication, authorization, and efficient data management.
-
-| Category | Details |
-| :--- | :--- |
-| **Stack** | MongoDB · Express.js · React.js · Node.js |
-| **Scale** | Full-stack web application |
-| **Performance** | REST API optimization and efficient MongoDB operations |
-| **Security** | Authentication · Authorization · API validation |
-| **Impact** | Supports stock trading and portfolio management workflows |
-| **Repository** | [GitHub](https://github.com/paridhisingla) |
-
-### Engineering Work
-
-* Developed RESTful backend APIs for stock trading and portfolio management.
-* Implemented secure authentication and authorization workflows.
-* Managed MongoDB-based application data.
-* Worked on API performance optimization.
-* Debugged application issues during development.
-* Followed a Git-based Agile development workflow.
-
-</details>
+- Full-stack application development
+- Backend and REST API development
+- Database design and management
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Operating Systems, DBMS and Computer Networks
 
 ---
 
-<details>
-<summary><b>Car Rental Management System</b></summary>
+## 🏆 Achievements
 
-<br>
-
-A full-stack rental management platform with separate user and administrative workflows for managing vehicles, users, and bookings.
-
-| Category | Details |
-| :--- | :--- |
-| **Stack** | MERN Stack |
-| **Scale** | Full-stack management application |
-| **Performance** | Structured database operations and REST APIs |
-| **Security** | Authentication · Validation · Error Handling |
-| **Impact** | Centralizes vehicle rental and booking operations |
-| **Repository** | [GitHub](https://github.com/paridhisingla) |
-
-### Engineering Work
-
-* Developed user and admin modules.
-* Designed database schemas for vehicles, users, and bookings.
-* Implemented REST APIs.
-* Added request validation and authentication.
-* Implemented structured error handling.
-* Designed workflows for rental and booking management.
-
-</details>
+- 🥉 2nd Runner-Up – University-Level Hackathon
+- Solved 200+ Data Structures and Algorithms problems.
+- Participated in competitive programming and software development activities.
 
 ---
 
-<details>
-<summary><b>Campus Management System</b></summary>
+## 📜 Certifications
 
-<br>
-
-A centralized MERN-based platform for managing students, faculty, courses, and administrative operations.
-
-| Category | Details |
-| :--- | :--- |
-| **Stack** | MongoDB · Express.js · React.js · Node.js |
-| **Scale** | Centralized academic management platform |
-| **Performance** | Efficient backend APIs and database operations |
-| **Security** | Role-Based Access Control |
-| **Impact** | Centralizes academic and administrative workflows |
-| **Repository** | [GitHub](https://github.com/paridhisingla) |
-
-### Engineering Work
-
-* Built backend APIs for academic operations.
-* Implemented role-based access control.
-* Managed student, faculty, course, and administrative data.
-* Designed database operations for efficient data handling.
-* Focused on secure and maintainable backend architecture.
-
-</details>
+- Cisco – Cyber Security Essentials
+- Meta – Full Stack Web Development with React
+- Coursera – Networks and Cybersecurity
+- Google Cloud – Cloud Computing Fundamentals
 
 ---
 
-# Experience
+## 👩‍💻 Coding Profiles
 
-### Computer Science Engineering — Chitkara University
-
-**Aug 2023 – Present**
-
-Pursuing a Bachelor of Engineering in Computer Science with a current CGPA of **8.66**.
-
-### Academic & Engineering Scope
-
-* Full-stack web application development
-* RESTful API development
-* Database design and management
-* Object-Oriented Programming
-* Data Structures & Algorithms
-* Operating Systems
-* DBMS
-* Computer Networks
-* System Design
-* Cloud Computing
-* MVC Architecture
+- [LeetCode](https://leetcode.com/u/Paridhi_Singla/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/)
+- [HackerRank](https://www.hackerrank.com/)
+- [CodeChef](https://www.codechef.com/)
 
 ---
 
-# Achievements
+## 📊 GitHub Statistics
 
-<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=paridhisingla&show_icons=true&theme=tokyonight&hide_border=true)
 
-| Recognition | Details |
-| :--- | :--- |
-| 🥉 **2nd Runner-Up** | University-level hackathon |
-| **Hackathon Development** | Built and presented a software solution in a competitive environment |
-| **Problem Solving** | Applied software engineering and analytical thinking to project development |
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=paridhisingla&layout=compact&theme=tokyonight&hide_border=true)
 
-</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=paridhisingla&theme=tokyonight&hide_border=true)
 
 ---
 
-# Certifications
+## 🌱 Currently Learning
 
-### Cisco Networking Academy
-
-![Cisco](https://img.shields.io/badge/Cisco-Cyber%20Security%20Essentials-6366F1?style=for-the-badge&logo=cisco&logoColor=white)
-
-**Cyber Security Essentials**
-
----
-
-### Coursera
-
-![Coursera](https://img.shields.io/badge/Coursera-Networks%20%26%20Cybersecurity-7C3AED?style=for-the-badge&logo=coursera&logoColor=white)
-
-**Networks and Cybersecurity**
-
-![Coursera](https://img.shields.io/badge/Coursera-Full%20Stack%20Web%20Development%20with%20React-8B5CF6?style=for-the-badge&logo=coursera&logoColor=white)
-
-**Full Stack Web Development with React — Meta**
+- Data Structures & Algorithms
+- System Design
+- Backend Engineering
+- Cloud Computing
+- AI / Machine Learning
 
 ---
 
-### Google Cloud
-
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Career%20Readiness%20Program-4F46E5?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-**Cloud Computing Fundamentals**
-
----
-
-# Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Paridhi_Singla/">
-<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-DSA-6366F1?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-Coding-8B5CF6?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-4C1D95?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=paridhisingla&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true&count_private=true" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=paridhisingla&layout=donut&hide_border=true&theme=tokyonight&langs_count=8" height="180"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=paridhisingla&theme=tokyonight&hide_border=true" width="75%"/>
-
-</div>
-
----
-
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=paridhisingla&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4"/>
-
-</div>
-
----
-
-# Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=paridhisingla&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true" width="95%"/>
-
-</div>
-
----
-
-# Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/paridhisingla/paridhisingla/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-# Current Focus
-
-```yaml
-learning:
-  - Data Structures & Algorithms
-  - System Design
-  - Backend Engineering
-  - AI / Machine Learning
-  - Cloud & DevOps
-
-building:
-  - Full-Stack Applications
-  - RESTful APIs
-  - Scalable Backend Systems
-  - AI-Enabled Software
-
-exploring:
-  - Next.js
-  - Spring Boot
-  - AWS
-  - System Architecture
-  - AI Engineering
-
-open_to:
-  - Software Engineering Opportunities
-  - Full-Stack Development
-  - Backend Engineering
-  - Technical Collaborations
-  - AI-Enabled Product Development
+**"Building, learning and improving one line of code at a time."**
