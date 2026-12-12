@@ -7,7 +7,7 @@ I'm a Computer Science Engineering student passionate about building scalable ap
 - 🎓 B.E. Computer Science Engineering — Chitkara University
 - 📊 CGPA: 8.66/10
 - 💻 Interested in Software Engineering, Full-Stack and Backend Development
-- 🧩 Solved 200+ Data Structures and Algorithms problems
+- 🧩 Solved 500+ LeetCode problems
 - 🌱 Currently exploring Next.js, Spring Boot, AWS and System Design
 
 ---
@@ -30,46 +30,19 @@ I'm a Computer Science Engineering student passionate about building scalable ap
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,javascript"/>
-</p>
+**Programming Languages:** Java, C++, C, Python, JavaScript
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,bootstrap"/>
-</p>
+**Frontend Development:** HTML5, CSS3, React.js, Next.js, Redux, Bootstrap
 
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring"/>
-</p>
+**Backend Development:** Node.js, Express.js, Spring Boot, RESTful APIs
 
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/>
-</p>
+**Databases:** MongoDB, MySQL, PostgreSQL
 
-### Core Computer Science
-- Data Structures & Algorithms
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Operating Systems
-- Computer Networks
-- System Design
+**Core Computer Science:** Data Structures & Algorithms, Object-Oriented Programming (OOP), DBMS, Operating Systems, Computer Networks, System Design
 
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,postman,vercel"/>
-</p>
+**Tools & Platforms:** Git, GitHub, Postman, Docker, Linux, AWS, Vercel
 
-### Development Concepts
-- Full-Stack Development
-- RESTful API Development
-- Authentication & Authorization
-- API Integration
-- MVC Architecture
-- Responsive Web Design
+**Development Concepts:** Full-Stack Development, API Integration, Authentication & Authorization, MVC Architecture, Responsive Web Design
 
 ---
 
@@ -130,9 +103,9 @@ August 2023 – Present
 
 ## 🏆 Achievements
 
-- 🥉 2nd Runner-Up – University-Level Hackathon
-- Solved 200+ Data Structures and Algorithms problems.
-- Participated in competitive programming and software development activities.
+- 🥇 Solved 500+ problems on LeetCode.
+- 🥉 2nd Runner-Up – University-Level Hackathon.
+- Active in Data Structures & Algorithms and competitive programming.
 
 ---
 
